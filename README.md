@@ -1,4 +1,6 @@
 
+As of 11/27/2026     
+
 
 This is the application VMEX, a spreadsheet that runs via
 VM370 CMS.  It is written in "C" and compiled using the 
